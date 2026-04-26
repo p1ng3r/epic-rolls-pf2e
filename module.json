@@ -1,0 +1,33 @@
+{
+  "id": "epic-rolls-pf2e",
+  "title": "Epic Rolls PF2E",
+  "description": "Foundation module for cinematic group roll tooling in Pathfinder 2E.",
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Epic Rolls PF2E Contributors"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/epic-rolls-pf2e.css"
+  ],
+  "manifest": "",
+  "download": "",
+  "url": ""
+}
